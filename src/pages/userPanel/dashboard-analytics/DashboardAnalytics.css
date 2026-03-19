@@ -1,0 +1,244 @@
+/* Analytics Styles */
+.analytics-overview {
+    padding: var(--spacing-8);
+    padding-bottom: 0;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--spacing-6);
+}
+
+
+.metric-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--border-radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.metric-icon.clicks {
+    background: rgba(255, 91, 60, 0.1);
+    color: var(--color-primary);
+}
+
+.metric-icon.links {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+}
+
+.metric-icon.scans {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+}
+
+.metric-icon.pages {
+    background: rgba(139, 92, 246, 0.1);
+    color: #8b5cf6;
+}
+
+.metric-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.metric-label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-tertiary);
+    margin-bottom: var(--spacing-1);
+}
+
+.metric-value {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+}
+
+.metric-change {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    margin-top: var(--spacing-1);
+}
+
+.metric-change.positive {
+    color: var(--color-success);
+}
+
+.metric-change.negative {
+    color: var(--color-error);
+}
+
+.analytics-charts {
+    padding: var(--spacing-8);
+}
+
+.chart-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--spacing-6);
+}
+
+.chart-card .card-body {
+    min-height: 250px;
+}
+
+.chart-placeholder {
+    height: 200px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    padding: var(--spacing-4);
+}
+
+.chart-bars {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    width: 100%;
+    height: 100%;
+    gap: var(--spacing-2);
+}
+
+.chart-bar {
+    flex: 1;
+    background: var(--color-primary);
+    border-radius: var(--border-radius-sm) var(--border-radius-sm) 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding-bottom: var(--spacing-2);
+    max-width: 60px;
+    transition: var(--transition-all);
+}
+
+.chart-bar:hover {
+    background: var(--color-primary-600);
+}
+
+.chart-bar span {
+    margin-top: var(--spacing-2);
+    font-size: var(--font-size-xs);
+    /* color: var(--color-text-tertiary); */
+    position: absolute;
+
+}
+
+.country-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+}
+
+.country-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+}
+
+.country-name {
+    width: 100px;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.country-bar {
+    flex: 1;
+    height: 8px;
+    background: var(--color-bg-secondary);
+    border-radius: var(--border-radius-full);
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background: var(--color-primary);
+    border-radius: var(--border-radius-full);
+}
+
+.country-count {
+    width: 60px;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    text-align: right;
+}
+
+.top-links {
+    padding: 0 var(--spacing-8) var(--spacing-8);
+}
+
+.trend {
+    font-weight: var(--font-weight-medium);
+}
+
+.trend.up {
+    color: var(--color-success);
+}
+
+.trend.down {
+    color: var(--color-error);
+}
+
+.device-browser {
+    padding: 0 var(--spacing-8) var(--spacing-8);
+}
+
+.device-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-8);
+}
+
+.device-section h4 {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-4);
+}
+
+.device-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+}
+
+.device-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-3);
+    background: var(--color-bg-secondary);
+    border-radius: var(--border-radius-md);
+}
+
+.device-name {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.device-percent {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+}
+
+.date-filter {
+    display: flex;
+    gap: var(--spacing-3);
+    align-items: center;
+}
+
+.date-filter .form-input {
+    width: auto;
+}
+
+
+
+.mobile_menu svg {
+    width: 29px;
+    height: 29px;
+}
+
+

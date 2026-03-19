@@ -1,0 +1,99 @@
+/* Domain Styles */
+.add-domain-section {
+    padding: var(--spacing-8);
+    padding-bottom: 0;
+}
+
+.setup-guide {
+    margin-top: var(--spacing-6);
+    padding-top: var(--spacing-6);
+    border-top: 1px solid var(--color-border-default);
+}
+
+.setup-guide h4 {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-3);
+}
+
+.setup-steps {
+    list-style: decimal;
+    padding-left: var(--spacing-5);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.setup-steps li {
+    margin-bottom: var(--spacing-2);
+}
+
+.setup-steps code {
+    background: var(--color-bg-secondary);
+    padding: var(--spacing-1) var(--spacing-2);
+    border-radius: var(--border-radius-sm);
+    font-family: var(--font-family-mono);
+    font-size: var(--font-size-xs);
+    color: var(--color-primary);
+}
+
+.domains-list {
+    padding: var(--spacing-8);
+}
+
+.domain-cell {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+}
+
+.dns-help {
+    padding: 0 var(--spacing-8) var(--spacing-8);
+}
+
+.dns-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-6);
+}
+
+.dns-info-item h4 {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-3);
+}
+
+.dns-providers {
+    list-style: none;
+    padding: 0;
+}
+
+.dns-providers li {
+    padding: var(--spacing-2) 0;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    border-bottom: 1px solid var(--color-border-default);
+}
+
+.dns-providers li:last-child {
+    border-bottom: none;
+}
+
+.dns-row {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--spacing-2) 0;
+    border-bottom: 1px solid var(--color-border-default);
+}
+
+.dns-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-tertiary);
+    text-transform: uppercase;
+}
+
+.dns-value {
+    font-size: var(--font-size-sm);
+    font-family: var(--font-family-mono);
+    color: var(--color-text-primary);
+    text-align: right;
+}
